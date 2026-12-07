@@ -31,7 +31,7 @@ Insert the images in their appropriate places.
 Publish the website in the LocalHost.
 
 ## PROGRAM:
-''' 
+```
 <!DOCTYPE html>
 <html>
 <head>
@@ -119,7 +119,7 @@ Publish the website in the LocalHost.
 
 </body>
 </html>
-'''
+```
 
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-07 142801.png>)
